@@ -1,6 +1,6 @@
-# Compressed Virtual Block Device (CVBD)
-
 ## Project Overview
+
+#Overview
 The project, Compressed Virtual Block Device(cvbd), aims to design and implement a Linux kernel level block driver that performs data compression using the LZ4 algorithm. The driver provides a standard block device interface to user space applications, allowing read and write operations where written data to the device is compressed before being stored in memory. In this setup, the RPI-1 acts as the client node that is taking write data from the user and compressing it using the LZ4 algorithm and storing it temporarily in RAM. The compressed data is then transmitted over a UDP to RPI-2, which is a server node. The server receives the compressed data, decompresses it and then using the same kernel LZ4 interface, and exposes it for reading. This design demonstrates an end-to-end compressed data transfer and storage pipeline between embedded Linux systems.
 
 
@@ -40,7 +40,10 @@ We plan to use the open-source LZ4 compression library to handle data compressio
 
 ## Previously Discussed Content:
 We plan to use the aesdsocket assignment as a reference to design our own UDP socket communication between the two Raspberry Pis. This will help us in setting up sockets, handling data transfer between a client and a server, and managing communication flow.
-New Content:
+
+---
+
+## New Content:
 We have discussed block drivers in class but have not implemented them in any previous assignments. In this project, we plan to apply those concepts by writing a Linux block driver that performs data compression and decompression. The use of UDP socket communication between two Raspberry Pis will be new content for us.
 
 ---
@@ -63,13 +66,15 @@ Both: Testing, performance evaluation, documentation and final demo
 
 ---
 
-## Schedule Page
-Schedule Page: https://github.com/users/anjo6767/projects/1/views/1
-
----
-
 ## Team project members
 - **Anuja Joshi**  
 - **Vaishnavi Jadhav**
+
+---
+
+## Schedule Page
+[Schedule Page](https://github.com/users/vaishnavijadhav19/projects/1/views/1?visibleFields=%5B%22Title%22%2C%22Status%22%2C%22Assignees%22%5D)
+
+
 
 
