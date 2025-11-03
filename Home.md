@@ -35,6 +35,7 @@ Buildroot
 
 ## Open-Source Projects Used:
 We plan to use the open-source LZ4 compression library to handle data compression and decompression in our kernel driver. We will also use the Linux UDP networking stack to send the compressed data from one Raspberry Pi to another. Both of these open-source components are available through Buildroot, which we will use to build the kernel, toolchain, and needed user-space packages for our project.
+[link for LZ4](https://lz4.org/)
 
 ---
 
