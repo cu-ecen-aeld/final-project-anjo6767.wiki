@@ -1,6 +1,6 @@
 # Project Overview
 
-#Overview
+# Overview:
 The project, Compressed Virtual Block Device(cvbd), aims to design and implement a Linux kernel level block driver that performs data compression using the LZ4 algorithm. The driver provides a standard block device interface to user space applications, allowing read and write operations where written data to the device is compressed before being stored in memory. In this setup, the RPI-1 acts as the client node that is taking write data from the user and compressing it using the LZ4 algorithm and storing it temporarily in RAM. The compressed data is then transmitted over a UDP to RPI-2, which is a server node. The server receives the compressed data, decompresses it and then using the same kernel LZ4 interface, and exposes it for reading. This design demonstrates an end-to-end compressed data transfer and storage pipeline between embedded Linux systems.
 
 
