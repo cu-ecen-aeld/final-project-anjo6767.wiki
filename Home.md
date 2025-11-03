@@ -61,9 +61,9 @@ N/A
 ---
 
 ## Group Overview
-Anuja Joshi: Buildroot setup, UDP socket client/server, data transfer flow, integration testing
-Vaishnavi Jadhav: Buildroot setup, block driver skeleton and read/write, LZ4 compression
-Both: Testing, performance evaluation, documentation and final demo
+- Anuja Joshi: Buildroot setup, UDP socket client/server, data transfer flow, integration testing
+- Vaishnavi Jadhav: Buildroot setup, block driver skeleton and read/write, LZ4 compression
+- Both: Testing, performance evaluation, documentation and final demo
 
 ---
 
