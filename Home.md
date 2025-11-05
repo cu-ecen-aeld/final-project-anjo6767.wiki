@@ -10,11 +10,11 @@ From a system point of view, the Compressed Virtual Block Device (cvbd) acts as 
 
 
 ### Project Goals
-•Implement a Linux block device driver that compresses and decompresses data using LZ4.
-•Use UDP communication to send compressed data from one RPI-1(client) to another RPI-2(server).
-•Integrate the driver into a Buildroot based Linux system for the Raspberry Pi 4.
-•Add IOCTL controls for runtime configuration and viewing statistics.
-•Measure and compare performance in terms of throughput, compression ratio, and CPU usage.
+- Implement a Linux block device driver that compresses and decompresses data using LZ4.
+- Use UDP communication to send compressed data from one RPI-1(client) to another RPI-2(server).
+- Integrate the driver into a Buildroot based Linux system for the Raspberry Pi 4.
+- Add IOCTL controls for runtime configuration and viewing statistics.
+- Measure and compare performance in terms of throughput, compression ratio, and CPU usage.
 
 ---
 
