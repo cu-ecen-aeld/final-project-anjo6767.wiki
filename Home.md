@@ -18,7 +18,7 @@ From a system point of view, the Compressed Virtual Block Device (cvbd) acts as 
 ---
 
 ## Block Diagram
-<img width="1067" height="736" alt="Correct_block_diagram" src="https://github.com/user-attachments/assets/633cf6a2-9239-4489-9662-d778c574bec3" />
+<img width="1035" height="717" alt="Correct_block_diagram" src="https://github.com/user-attachments/assets/5ad51940-49bd-4745-b331-25b410556371" />
 
 ---
 
