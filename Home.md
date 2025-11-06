@@ -33,7 +33,7 @@ Buildroot
 ---
 
 ## Open-Source Projects Used:
-We plan to use the open-source LZ4 compression library to handle data compression and decompression in our kernel driver. Both of these open-source components are available through Buildroot, which we will use to build the kernel, toolchain, and needed user-space packages for our project.
+We plan to use the open-source LZ4 compression library to handle data compression and decompression in our kernel driver. This component is open-source component and is available through Buildroot, which we will use to build the kernel, toolchain, and needed packages for our project.
 [link for LZ4](https://lz4.org/)
 
 ---
