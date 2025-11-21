@@ -73,7 +73,7 @@ N/A
 ---
 
 ## Schedule Page
-[Schedule Page](https://github.com/users/vaishnavijadhav19/projects/1/views/1?visibleFields=%5B%22Title%22%2C%22Status%22%2C%22Assignees%22%5D)
+[Schedule Page](https://github.com/users/vaishnavijadhav19/projects/1/views/1)
 
 
 
