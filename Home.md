@@ -26,7 +26,9 @@ The motivation behind this project is to understand how Linux block drivers oper
 ---
 
 ## Block Diagram
-![final_block_dia](https://github.com/user-attachments/assets/0fd50461-59d2-47e9-8cb8-63715d9edfc5)
+
+<img width="563" height="400" alt="image" src="https://github.com/user-attachments/assets/641cd43f-c78a-4a44-8474-ba83d05187a6" />
+
 
 ---
 
@@ -42,7 +44,7 @@ Buildroot
 
 ## Open-Source Projects Used:
 We plan to use the open-source LZO compression library to handle data compression and decompression in our kernel driver. This component is open-source component and is available through Buildroot, which we will use to build the kernel, toolchain, and needed packages for our project.
-[link for LZO](https://lzO.org/)
+[link for LZO](https://docs.kernel.org/staging/lzo.html)
 
 ---
 
