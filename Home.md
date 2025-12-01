@@ -27,8 +27,7 @@ The motivation behind this project is to understand how Linux block drivers oper
 
 ## Block Diagram
 
-<img width="563" height="400" alt="image" src="https://github.com/user-attachments/assets/641cd43f-c78a-4a44-8474-ba83d05187a6" />
-
+<img width="1270" height="855" alt="image" src="https://github.com/user-attachments/assets/aaf0689e-f513-44d5-8919-17146bee8aac" />
 
 ---
 
