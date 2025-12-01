@@ -81,6 +81,23 @@ N/A
 
 ---
 
+
+## Current Project Status
+
+The block driver and user-space client/server applications are fully implemented and tested on x86. We have also built a Buildroot-based ARM64 Linux image with the integrated driver. The only remaining step is testing the setup on the Raspberry Pi, which was delayed in Sprint 3 due to SD card flashing issues. All core development—driver code, networking flow, and Buildroot integration—is complete and ready for deployment once the flashing issue is resolved.
+
+---
+
+## Future Work
+
+Test the full system on Raspberry Pi devices, including loading the driver, running the client–server setup, and validating compression/decompression across both boards.
+
+Resolve the SD card flashing issue that prevented Raspberry Pi testing in Sprint 3.
+
+Perform final verification of system behavior on ARM64 hardware, including throughput, compression ratio, and stability tests.
+
+---
+
 ## Schedule Page
 [Schedule Page](https://github.com/users/vaishnavijadhav19/projects/1/views/1)
 
