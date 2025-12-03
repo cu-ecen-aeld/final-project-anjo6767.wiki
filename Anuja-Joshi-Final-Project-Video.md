@@ -1,21 +1,23 @@
 ### **Overview**
 
 This page summarizes my contribution to the Compressed Virtual Block Device (cvbd) Final Project for AESD.
-My work focused entirely on the user-space TCP/IP client–server applications responsible for transferring compressed data and metadata between Raspberry Pi 1 and Raspberry Pi 2. I implemented all socket communication, multithreaded file handling, metadata packaging, SHA-256 verification, and the logic required on the server side to receive files, reconstruct block data, and trigger decompression.
+My work focused entirely on the user-space TCP/IP client–server applications responsible for transferring compressed data and metadata between Raspberry Pi 1(client) and Raspberry Pi 2(server). I implemented all socket communication, multithreaded file handling, metadata packaging, SHA-256 verification, and the logic required on the server side to receive files, reconstruct block data, and trigger decompression.
 
 ---
 
-### **## The video demonstrates:**
+### ** The video demonstrates:**
 
--Loading the cvbd kernel module and creating /dev/compblk0.
+- Introduce the project architecture and the two-Raspberry-Pi compression–decompression workflow.
 
--A brief about block_device_operations.
+- Explain the userspace write/read flow to the kernel block driver and how compression/decompression occurs in kernel space.
 
--That read/write do not go through file ops but come from the Linux block layer.
+- Demonstrate loading the kernel modules and creating /dev/compblk0 on both client and server.
 
--Compression on write and decompression on read inside the block driver.
+- Show the input file directory, generated compressed (_rx) files, metadata files, and final output files.
 
--Client file input and server output file verification in the end-to-end demo.
+- Walk through client-side and server-side logs for file processing, TCP transfer, block reconstruction, and decompression.
+
+- Explain the metadata file structure and show final SHA-256 verification between original and reconstructed output.
 
 ---
 
