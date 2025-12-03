@@ -86,6 +86,12 @@ N/A
 ## Schedule Page
 [Schedule Page](https://github.com/users/vaishnavijadhav19/projects/1/views/1)
 
+---
+
+## Student Video Demos
+- [Anuja Demo link](https://drive.google.com/drive/folders/1qCVeo5ZMPW9tO8gV433sjWWsbiQeDdD2)
+- [Vaishnavi Demo link](https://drive.google.com/drive/folders/1c-dwHOt1DCn81XnXlMl6yzm4VoqchZiV)
+
 
 
 
