@@ -37,8 +37,8 @@ My work focused entirely on the user-space TCP/IP client–server applications r
 
 ### **Lessons Learned**
 
--How to design robust networked applications using sockets and reliable I/O loops.
+- How to design robust networked applications using sockets and reliable I/O loops.
 
--How SHA-256 hashing can be used for verifying end-to-end data integrity.
+- How SHA-256 hashing can be used for verifying end-to-end data integrity.
 
--The importance of careful metadata handling to avoid mismatches during decompression.
+- The importance of careful metadata handling to avoid mismatches during decompression.
