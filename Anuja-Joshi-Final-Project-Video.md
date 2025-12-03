@@ -23,7 +23,7 @@ My work focused entirely on the user-space TCP/IP client–server applications r
 
 ### **Challenges**
 
-## **My most difficult challenges were:**
+#### **My most difficult challenges were:**
 
 - Implementing a reliable TCP transfer pipeline for large files without corruption.
 
