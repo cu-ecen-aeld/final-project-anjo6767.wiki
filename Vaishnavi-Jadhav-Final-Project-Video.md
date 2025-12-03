@@ -1,13 +1,14 @@
-### **Overview**
+## Overview
 
 This page summarizes my contribution to the Compressed Virtual Block Device (cvbd) Final Project for AESD.
 
 My work centered on implementing the Linux kernel block device driver. I developed the driver’s initialization flow, gendisk setup, blk-mq request queue, and complete read/write handling. I also integrated LZO compression inside the write path, managed metadata and offsets for storing compressed blocks, and implemented the corresponding decompression logic in the read path. Most of my effort went into ensuring correct interaction with the block layer, debugging BIO/sector behavior, validating memory safety, and guaranteeing that data read from the device matches the original uncompressed content.
 
 ---
-### **VIDEO OUTLINE:**
+## VIDEO OUTLINE:
 
-## VIDEO LINK: https://drive.google.com/drive/folders/1c-dwHOt1DCn81XnXlMl6yzm4VoqchZiV
+VIDEO LINK: https://drive.google.com/drive/folders/1c-dwHOt1DCn81XnXlMl6yzm4VoqchZiV
+
 ### **The video demonstrates:**
 
 -Loading the cvbd kernel module and creating /dev/compblk0.
@@ -22,7 +23,7 @@ My work centered on implementing the Linux kernel block device driver. I develop
 
 ---
 
-### **Challenges**
+## Challenges
 
 ## **My most difficult challenges were:**
 
@@ -34,7 +35,7 @@ My work centered on implementing the Linux kernel block device driver. I develop
 
 ---
 
-### **Lessons Learned**
+## Lessons Learned
 
 -The most important topics I learned from this project were:
 
