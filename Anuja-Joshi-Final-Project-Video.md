@@ -25,13 +25,13 @@ My work focused entirely on the user-space TCP/IP client–server applications r
 
 ## **My most difficult challenges were:**
 
--Implementing a reliable TCP transfer pipeline for large files without corruption.
+- Implementing a reliable TCP transfer pipeline for large files without corruption.
 
--Ensuring correct ordering of sending compressed data first and metadata second.
+- Ensuring correct ordering of sending compressed data first and metadata second.
 
--Parsing metadata correctly on RPi-2 to map block offsets and lengths.
+- Parsing metadata correctly on RPi-2 to map block offsets and lengths.
 
--Coordinating the multi-threaded file processing logic and managing synchronization.
+- Coordinating the multi-threaded file processing logic and managing synchronization.
 
 ---
 
