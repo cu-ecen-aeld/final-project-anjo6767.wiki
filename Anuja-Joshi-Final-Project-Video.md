@@ -5,6 +5,12 @@ My work focused entirely on the user-space TCP/IP client–server applications r
 
 ---
 
+## VIDEO OUTLINE:
+
+[Demo link](https://drive.google.com/drive/folders/1qCVeo5ZMPW9tO8gV433sjWWsbiQeDdD2)
+
+---
+
 ### **The video demonstrates:**
 
 - Introduce the project architecture and the two-Raspberry-Pi compression–decompression workflow.
