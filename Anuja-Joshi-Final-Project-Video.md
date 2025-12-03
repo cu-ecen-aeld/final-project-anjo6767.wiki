@@ -5,7 +5,7 @@ My work focused entirely on the user-space TCP/IP client–server applications r
 
 ---
 
-### ** The video demonstrates:**
+### **The video demonstrates:**
 
 - Introduce the project architecture and the two-Raspberry-Pi compression–decompression workflow.
 
