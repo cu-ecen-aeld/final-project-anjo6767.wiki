@@ -15,7 +15,7 @@ The motivation behind this project is to understand how Linux block drivers oper
 
 -Design and implement a Linux kernel-level block device driver that performs in-kernel compression and decompression using the LZO algorithm.
 
--Expose a standard block-device interface where all write requests are compressed before being stored in RAM, and all read requests return fully decompressed data to user space.
+-Expose a standard block-device interface where the write requests are compressed before being stored in RAM, and all read requests return fully decompressed data to user space.
 
 -Provide IOCTL interfaces for exporting compressed blocks and metadata from RPI-1 and importing them back into the block device on RPI-2 for reconstruction.
 
