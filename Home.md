@@ -17,11 +17,13 @@ The motivation behind this project is to understand how Linux block drivers oper
 
 -Expose a standard block-device interface where all write requests are compressed before being stored in RAM, and all read requests return fully decompressed data to user space.
 
--Create a client–server architecture where RPI-1 compresses incoming write data in kernel space and transmits the compressed blocks over TCP/IP to RPI-2.
+-Provide IOCTL interfaces for exporting compressed blocks and metadata from RPI-1 and importing them back into the block device on RPI-2 for reconstruction.
+
+-Create a client–server architecture where RPI-1 compresses incoming write data in kernel space and transmits the compressed blocks and metadata over TCP/IP to RPI-2.
 
 -Implement kernel-space decompression on RPI-2, restoring compressed data received over the network and exposing it through a block device for user-space reads.
 
--Demonstrate an end-to-end compressed block storage pipeline across two devices by integrating compression, networking, and block-driver operations into a unified system.
+-Demonstrate an end-to-end compressed block storage pipeline across two devices by integrating compression, metadate handling, networking, decompression and block-driver operations into a unified system.
 
 ---
 
