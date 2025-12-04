@@ -17,7 +17,7 @@ This page provides an overview of Vaishnavi Jadhav’s contribution to the AESD 
 7. Implemented decompression logic in the read path.
 
 ---
-## VIDEO OUTLINE:
+## VIDEO OUTLINE
 
 VIDEO LINK: https://drive.google.com/drive/folders/1c-dwHOt1DCn81XnXlMl6yzm4VoqchZiV
 
