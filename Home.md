@@ -73,7 +73,7 @@ N/A
 
 ## Group Overview
 - Anuja Joshi: Buildroot setup, TCP/IP socket client/server, data transfer flow, integration testing
-- Vaishnavi Jadhav: Buildroot setup, block driver skeleton and read/write, LZO compression
+- Vaishnavi Jadhav: Buildroot setup, block driver, LZO compression and decompression
 - Both: Testing, performance evaluation, documentation and final demo
 
 ---
