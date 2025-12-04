@@ -47,4 +47,6 @@ My work focused entirely on the user-space TCP/IP client–server applications r
 
 - How SHA-256 hashing can be used for verifying end-to-end data integrity.
 
+- How userspace interacts with kernel-space through custom block drivers and IOCTL interfaces.
+
 - The importance of careful metadata handling to avoid mismatches during decompression.
