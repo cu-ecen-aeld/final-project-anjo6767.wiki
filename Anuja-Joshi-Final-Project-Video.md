@@ -1,6 +1,7 @@
 ### **Overview**
 
 This page provide's an overview of Anuja Joshi's contribution to the AESD Final Project
+
 My work focused entirely on the user-space TCP/IP client–server applications responsible for transferring compressed data and metadata between Raspberry Pi 1(client) and Raspberry Pi 2(server). I implemented all socket communication, multithreaded file handling, metadata packaging, SHA-256 verification, and the logic required on the server side to receive files, reconstruct block data, and trigger decompression.
 
 ---
